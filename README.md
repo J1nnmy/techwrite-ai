@@ -40,7 +40,7 @@ The pipeline is optimized using **DSPy's BootstrapFewShot**, which automatically
 
 | Dataset | Accuracy / Score | Notes |
 |---|---|---|
-| ISOT (44,898 samples, post-cleaning) | **3.80 / 5.0** | Hold-out average across 4 dimensions |
+| OpenAI/Anthropic cookbook | **4.0 / 5.0** | Hold-out average across 4 dimensions |
 | Structural Integrity improvement | **2.2 → 3.9** | Biggest gain from outline injection |
 | Code Quality improvement | **2.6 → 3.7** | Few-shot demos teach complete import context |
 
