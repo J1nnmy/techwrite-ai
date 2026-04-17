@@ -6,6 +6,12 @@ Built for IS6620 (Large Language Models & Prompt Engineering) at City University
 
 ---
 
+## Demo
+
+https://github.com/user-attachments/assets/1eba1134-bcc9-4624-a4f9-0e95d6db85a7
+
+---
+
 ## What it does
 
 1. **Polish Topic** — Refines a vague idea (e.g. "that pytorch gradient thing") into a precise, professional title
